@@ -80,9 +80,6 @@
 	  <MauiXaml Update="Views\Inicio.xaml">
 	    <Generator>MSBuild:Compile</Generator>
 	  </MauiXaml>
-	  <MauiXaml Update="Views\Sobre.xaml">
-	    <Generator>MSBuild:Compile</Generator>
-	  </MauiXaml>
 	  <MauiXaml Update="Views\Sucesso.xaml">
 	    <Generator>MSBuild:Compile</Generator>
 	  </MauiXaml>
