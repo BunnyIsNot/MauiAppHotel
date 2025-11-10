@@ -58,7 +58,8 @@
                                TextColor="{StaticResource Primary}"/>
 
                         <Picker x:Name="pck_quarto"
-                                Title="Selecione sua Acomodação" />
+                                Title="Selecione sua Acomodação"
+                                ItemDisplayBinding="{Binding Descricao}"/>
                     </VerticalStackLayout>
                 </Frame>
 
@@ -74,6 +75,7 @@
                         <HorizontalStackLayout HorizontalOptions="CenterAndExpand">
                             <Label Text="Check-in:" />
                             <DatePicker x:Name="dtpck_checkin"
+                                        DateSelected="dtpck_checkin_DateSelected"
                                         Format="dd/MM/yyyy" />
                         </HorizontalStackLayout>
 
@@ -85,20 +87,10 @@
                     </VerticalStackLayout>
                 </Frame>
 
-                <Button Text="Avançar"
-                        Clicked="Avancar_Clicked"
-                        BackgroundColor="{StaticResource Primary}"
-                        TextColor="White"
-                        CornerRadius="20" />
+                <Button Text="Avançar" Clicked="Button_Clicked"   />
 
             </VerticalStackLayout>
         </Frame>
-
-        <Button Text="Sobre o Aplicativo"
-        Clicked="Sobre_Clicked"
-        BackgroundColor="{StaticResource Primary}"
-        TextColor="White"
-        CornerRadius="20" />
 
     </VerticalStackLayout>
 
